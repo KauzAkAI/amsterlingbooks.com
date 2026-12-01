@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4245
+      "rate": 1.4278
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6544
+      "rate": 6.6525
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.91266
+      "rate": 0.91794
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.76211
+      "rate": 0.76639
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 93.0
+      "rate": 92.31
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 159.54
+      "rate": 159.64
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1334.9
+      "rate": 1330.89
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.5117
+      "rate": 19.6989
     }
   },
-  "generated_at": "2026-11-28T03:45:11+00:00",
+  "generated_at": "2026-12-01T03:43:08+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -194,10 +194,6 @@
       },
       {
         "date": "2026-11-19",
-        "rate": 7.45
-      },
-      {
-        "date": "2026-11-19",
         "rate": 7.28
       },
       {
@@ -227,6 +223,10 @@
       {
         "date": "2026-11-27",
         "rate": 7.29
+      },
+      {
+        "date": "2026-11-30",
+        "rate": 7.31
       }
     ]
   },
@@ -291,79 +291,79 @@
   },
   "news": [
     {
+      "published": "Tue, 01 Dec 2026 01:12:25",
+      "source": "CNBC",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+    },
+    {
+      "published": "Mon, 30 Nov 2026 11:06:32",
+      "source": "CNBC",
+      "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+    },
+    {
+      "published": "Mon, 30 Nov 2026 06:43:14",
+      "source": "CNBC",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+    },
+    {
+      "published": "Sat, 28 Nov 2026 06:00:01",
+      "source": "CNBC",
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
+    },
+    {
       "published": "Fri, 27 Nov 2026 06:09:51",
       "source": "CNBC",
       "title": "China\u2019s factories are growing profits again, but the AI boom is picking the winners",
       "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
     },
     {
-      "published": "Fri, 27 Nov 2026 06:50:38",
-      "source": "CNBC",
-      "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
-    },
-    {
-      "published": "Thu, 26 Nov 2026 12:46:55",
-      "source": "CNBC",
-      "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
-    },
-    {
-      "published": "Wed, 25 Nov 2026 21:56:43",
-      "source": "CNBC",
-      "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
-      "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html"
-    },
-    {
-      "published": "Wed, 25 Nov 2026 14:18:45",
-      "source": "CNBC",
-      "title": "Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-    },
-    {
-      "published": "Sat, 28 Nov 2026 00:00:00",
+      "published": "Mon, 30 Nov 2026 22:30:00",
       "source": "MarketWatch",
-      "title": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories"
+      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 27 Nov 2026 23:30:00",
+      "published": "Mon, 30 Nov 2026 22:29:00",
       "source": "MarketWatch",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 27 Nov 2026 23:15:00",
+      "published": "Mon, 30 Nov 2026 22:08:00",
       "source": "MarketWatch",
-      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+      "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 27 Nov 2026 20:16:00",
+      "published": "Mon, 30 Nov 2026 22:00:00",
       "source": "MarketWatch",
-      "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories"
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 27 Nov 2026 19:55:00",
+      "published": "Mon, 30 Nov 2026 21:56:00",
       "source": "MarketWatch",
-      "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-      "url": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories"
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Nov 27 2026",
-      "change": 0.11,
-      "rate": 6.93
+      "asof_label": "Nov 30 2026",
+      "change": 0.02,
+      "rate": 6.95
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Nov 27 2026",
-      "change": 0.03,
+      "asof_label": "Nov 30 2026",
+      "change": 0.02,
       "rate": 6.52
     }
   },
