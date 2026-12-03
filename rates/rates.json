@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4257
+      "rate": 1.426
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6646
+      "rate": 6.6587
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.91684
+      "rate": 0.92362
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.76596
+      "rate": 0.7703
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.5
+      "rate": 92.97
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 159.87
+      "rate": 160.35
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1327.45
+      "rate": 1321.5
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.5819
+      "rate": 19.6536
     }
   },
-  "generated_at": "2026-12-02T11:41:53+00:00",
+  "generated_at": "2026-12-03T15:45:52+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -197,10 +197,6 @@
         "rate": 7.28
       },
       {
-        "date": "2026-11-23",
-        "rate": 7.34
-      },
-      {
         "date": "2026-11-24",
         "rate": 7.32
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-01",
         "rate": 7.41
+      },
+      {
+        "date": "2026-12-02",
+        "rate": 7.45
       }
     ]
   },
@@ -291,6 +291,18 @@
   },
   "news": [
     {
+      "published": "Thu, 03 Dec 2026 02:44:30",
+      "source": "CNBC",
+      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+    },
+    {
+      "published": "Wed, 02 Dec 2026 15:25:52",
+      "source": "CNBC",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
       "published": "Wed, 02 Dec 2026 09:18:21",
       "source": "CNBC",
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -309,31 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
     },
     {
-      "published": "Tue, 01 Dec 2026 17:01:17",
-      "source": "CNBC",
-      "title": "Job openings rose in October to highest level in more than two years",
-      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+      "published": "Thu, 03 Dec 2026 15:31:00",
+      "source": "MarketWatch",
+      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
+      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 01 Dec 2026 11:23:18",
-      "source": "CNBC",
-      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+      "published": "Thu, 03 Dec 2026 15:25:00",
+      "source": "MarketWatch",
+      "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
+      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 03 Dec 2026 15:09:00",
+      "source": "MarketWatch",
+      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
+      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 03 Dec 2026 15:05:00",
+      "source": "MarketWatch",
+      "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
+      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 03 Dec 2026 14:15:00",
+      "source": "MarketWatch",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 01 2026",
-      "change": 0.01,
-      "rate": 6.96
+      "asof_label": "Dec 02 2026",
+      "change": 0.04,
+      "rate": 7.0
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 01 2026",
-      "change": 0.1,
+      "asof_label": "Dec 02 2026",
+      "change": 0.04,
       "rate": 6.52
     }
   },
