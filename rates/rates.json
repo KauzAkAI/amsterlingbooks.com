@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.426
+      "rate": 1.4269
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6587
+      "rate": 6.6706
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.92362
+      "rate": 0.92584
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.7703
+      "rate": 0.77227
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.97
+      "rate": 92.98
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 160.35
+      "rate": 161.05
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1321.5
+      "rate": 1319.85
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.6536
+      "rate": 19.8037
     }
   },
-  "generated_at": "2026-12-04T08:47:04+00:00",
+  "generated_at": "2026-12-04T21:26:17+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -181,20 +181,12 @@
   "history": {
     "thirty_year_fixed_daily": [
       {
-        "date": "2026-11-11",
-        "rate": 7.21
-      },
-      {
         "date": "2026-11-18",
         "rate": 7.35
       },
       {
         "date": "2026-11-19",
         "rate": 7.28
-      },
-      {
-        "date": "2026-11-25",
-        "rate": 7.26
       },
       {
         "date": "2026-11-25",
@@ -221,12 +213,20 @@
         "rate": 7.45
       },
       {
+        "date": "2026-12-02",
+        "rate": 7.28
+      },
+      {
         "date": "2026-12-03",
         "rate": 7.44
       },
       {
         "date": "2026-12-03",
         "rate": 7.21
+      },
+      {
+        "date": "2026-12-04",
+        "rate": 7.37
       }
     ]
   },
@@ -291,6 +291,18 @@
   },
   "news": [
     {
+      "published": "Fri, 04 Dec 2026 13:57:27",
+      "source": "CNBC",
+      "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+    },
+    {
+      "published": "Fri, 04 Dec 2026 15:52:20",
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
       "published": "Fri, 04 Dec 2026 06:03:37",
       "source": "CNBC",
       "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -303,67 +315,55 @@
       "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
     },
     {
-      "published": "Thu, 03 Dec 2026 22:50:01",
+      "published": "Fri, 04 Dec 2026 13:25:44",
       "source": "CNBC",
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
     },
     {
-      "published": "Thu, 03 Dec 2026 02:44:30",
-      "source": "CNBC",
-      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-    },
-    {
-      "published": "Wed, 02 Dec 2026 15:25:52",
-      "source": "CNBC",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
-    },
-    {
-      "published": "Fri, 04 Dec 2026 08:11:00",
+      "published": "Fri, 04 Dec 2026 21:21:00",
       "source": "MarketWatch",
-      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
+      "title": "The winners and losers of November\u2019s job market, in 3 charts",
+      "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 04 Dec 2026 02:34:00",
+      "published": "Fri, 04 Dec 2026 21:07:00",
       "source": "MarketWatch",
-      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+      "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 04 Dec 2026 01:45:00",
+      "published": "Fri, 04 Dec 2026 20:22:00",
       "source": "MarketWatch",
-      "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+      "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
+      "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 04 Dec 2026 01:30:00",
+      "published": "Fri, 04 Dec 2026 20:16:00",
       "source": "MarketWatch",
-      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 04 Dec 2026 00:17:00",
+      "published": "Fri, 04 Dec 2026 20:15:00",
       "source": "MarketWatch",
-      "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+      "title": "Housing costs aren\u2019t just a Gen Z problem \u2014 their parents also pay a price when young adults buy homes",
+      "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 03 2026",
-      "change": -0.01,
-      "rate": 6.99
+      "asof_label": "Dec 04 2026",
+      "change": -0.03,
+      "rate": 6.96
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 03 2026",
-      "change": -0.01,
+      "asof_label": "Dec 04 2026",
+      "change": -0.07,
       "rate": 6.52
     }
   },
