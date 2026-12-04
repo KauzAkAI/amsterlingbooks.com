@@ -135,7 +135,7 @@
       "rate": 19.6536
     }
   },
-  "generated_at": "2026-12-03T15:45:52+00:00",
+  "generated_at": "2026-12-04T08:47:04+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -185,20 +185,12 @@
         "rate": 7.21
       },
       {
-        "date": "2026-11-12",
-        "rate": 7.11
-      },
-      {
         "date": "2026-11-18",
         "rate": 7.35
       },
       {
         "date": "2026-11-19",
         "rate": 7.28
-      },
-      {
-        "date": "2026-11-24",
-        "rate": 7.32
       },
       {
         "date": "2026-11-25",
@@ -227,6 +219,14 @@
       {
         "date": "2026-12-02",
         "rate": 7.45
+      },
+      {
+        "date": "2026-12-03",
+        "rate": 7.44
+      },
+      {
+        "date": "2026-12-03",
+        "rate": 7.21
       }
     ]
   },
@@ -291,6 +291,24 @@
   },
   "news": [
     {
+      "published": "Fri, 04 Dec 2026 06:03:37",
+      "source": "CNBC",
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    },
+    {
+      "published": "Thu, 03 Dec 2026 21:28:10",
+      "source": "CNBC",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+    },
+    {
+      "published": "Thu, 03 Dec 2026 22:50:01",
+      "source": "CNBC",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    },
+    {
       "published": "Thu, 03 Dec 2026 02:44:30",
       "source": "CNBC",
       "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
@@ -303,67 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
     },
     {
-      "published": "Wed, 02 Dec 2026 09:18:21",
-      "source": "CNBC",
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
-    },
-    {
-      "published": "Wed, 02 Dec 2026 08:28:24",
-      "source": "CNBC",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-    },
-    {
-      "published": "Tue, 01 Dec 2026 19:57:38",
-      "source": "CNBC",
-      "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
-    },
-    {
-      "published": "Thu, 03 Dec 2026 15:31:00",
+      "published": "Fri, 04 Dec 2026 08:11:00",
       "source": "MarketWatch",
-      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
-      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 03 Dec 2026 15:25:00",
+      "published": "Fri, 04 Dec 2026 02:34:00",
       "source": "MarketWatch",
-      "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 03 Dec 2026 15:09:00",
+      "published": "Fri, 04 Dec 2026 01:45:00",
       "source": "MarketWatch",
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories"
+      "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 03 Dec 2026 15:05:00",
+      "published": "Fri, 04 Dec 2026 01:30:00",
       "source": "MarketWatch",
-      "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
-      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories"
+      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 03 Dec 2026 14:15:00",
+      "published": "Fri, 04 Dec 2026 00:17:00",
       "source": "MarketWatch",
-      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+      "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 02 2026",
-      "change": 0.04,
-      "rate": 7.0
+      "asof_label": "Dec 03 2026",
+      "change": -0.01,
+      "rate": 6.99
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 02 2026",
-      "change": 0.04,
+      "asof_label": "Dec 03 2026",
+      "change": -0.01,
       "rate": 6.52
     }
   },
@@ -394,43 +394,43 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.27
+      "yield": 4.29
     },
     {
       "tenor": "3M",
-      "yield": 4.35
+      "yield": 4.34
     },
     {
       "tenor": "6M",
-      "yield": 4.46
+      "yield": 4.52
     },
     {
       "tenor": "1Y",
-      "yield": 4.61
+      "yield": 4.71
     },
     {
       "tenor": "2Y",
-      "yield": 4.69
+      "yield": 4.86
     },
     {
       "tenor": "5Y",
-      "yield": 4.74
+      "yield": 4.92
     },
     {
       "tenor": "7Y",
-      "yield": 4.82
+      "yield": 4.99
     },
     {
       "tenor": "10Y",
-      "yield": 4.94
+      "yield": 5.08
     },
     {
       "tenor": "20Y",
-      "yield": 5.36
+      "yield": 5.47
     },
     {
       "tenor": "30Y",
-      "yield": 5.33
+      "yield": 5.42
     }
   ],
   "warnings": []
