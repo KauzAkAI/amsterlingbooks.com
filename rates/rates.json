@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4262
+      "rate": 1.4238
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6735
+      "rate": 6.6744
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.922
+      "rate": 0.91912
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.76978
+      "rate": 0.76645
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.54
+      "rate": 92.5
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 160.66
+      "rate": 161.19
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1318.96
+      "rate": 1319.41
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.8958
+      "rate": 19.796
     }
   },
-  "generated_at": "2026-12-08T23:58:53+00:00",
+  "generated_at": "2026-12-10T04:00:37+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -197,10 +197,6 @@
         "rate": 7.21
       },
       {
-        "date": "2026-12-01",
-        "rate": 7.41
-      },
-      {
         "date": "2026-12-02",
         "rate": 7.45
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-08",
         "rate": 7.35
+      },
+      {
+        "date": "2026-12-09",
+        "rate": 7.33
       }
     ]
   },
@@ -291,79 +291,49 @@
   },
   "news": [
     {
-      "published": "Tue, 08 Dec 2026 23:41:07",
+      "published": "Wed, 09 Dec 2026 22:59:12",
       "source": "CNBC",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
     },
     {
-      "published": "Tue, 08 Dec 2026 14:32:57",
+      "published": "Wed, 09 Dec 2026 21:38:45",
       "source": "CNBC",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
     },
     {
-      "published": "Tue, 08 Dec 2026 16:05:05",
+      "published": "Wed, 09 Dec 2026 19:17:00",
       "source": "CNBC",
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+      "title": "Here is what changed in the new Fed statement",
+      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
     },
     {
-      "published": "Mon, 07 Dec 2026 00:52:54",
+      "published": "Wed, 09 Dec 2026 17:41:15",
       "source": "CNBC",
-      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
     },
     {
-      "published": "Sun, 06 Dec 2026 15:06:45",
+      "published": "Wed, 09 Dec 2026 03:15:59",
       "source": "CNBC",
-      "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 23:55:00",
-      "source": "MarketWatch",
-      "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
-      "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 23:15:00",
-      "source": "MarketWatch",
-      "title": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-      "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 22:26:00",
-      "source": "MarketWatch",
-      "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
-      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 22:24:00",
-      "source": "MarketWatch",
-      "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 22:20:00",
-      "source": "MarketWatch",
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 08 2026",
-      "change": 0.0,
-      "rate": 6.95
+      "asof_label": "Dec 09 2026",
+      "change": -0.01,
+      "rate": 6.94
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 08 2026",
-      "change": 0.0,
+      "asof_label": "Dec 09 2026",
+      "change": -0.02,
       "rate": 6.52
     }
   },
@@ -394,11 +364,11 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.29
+      "yield": 4.3
     },
     {
       "tenor": "3M",
-      "yield": 4.37
+      "yield": 4.38
     },
     {
       "tenor": "6M",
@@ -406,31 +376,31 @@
     },
     {
       "tenor": "1Y",
-      "yield": 4.71
+      "yield": 4.7
     },
     {
       "tenor": "2Y",
-      "yield": 4.83
+      "yield": 4.78
     },
     {
       "tenor": "5Y",
-      "yield": 4.85
+      "yield": 4.78
     },
     {
       "tenor": "7Y",
-      "yield": 4.92
+      "yield": 4.84
     },
     {
       "tenor": "10Y",
-      "yield": 5.01
+      "yield": 4.92
     },
     {
       "tenor": "20Y",
-      "yield": 5.42
+      "yield": 5.35
     },
     {
       "tenor": "30Y",
-      "yield": 5.38
+      "yield": 5.31
     }
   ],
   "warnings": []
