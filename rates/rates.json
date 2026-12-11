@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4238
+      "rate": 1.4307
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6744
+      "rate": 6.6722
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.91912
+      "rate": 0.92123
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.76645
+      "rate": 0.76848
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.5
+      "rate": 92.78
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 161.19
+      "rate": 161.2
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1319.41
+      "rate": 1322.24
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.796
+      "rate": 19.8204
     }
   },
-  "generated_at": "2026-12-10T04:00:37+00:00",
+  "generated_at": "2026-12-11T06:29:53+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -185,20 +185,12 @@
         "rate": 7.35
       },
       {
-        "date": "2026-11-19",
-        "rate": 7.28
-      },
-      {
         "date": "2026-11-25",
         "rate": 7.38
       },
       {
         "date": "2026-11-25",
         "rate": 7.21
-      },
-      {
-        "date": "2026-12-02",
-        "rate": 7.45
       },
       {
         "date": "2026-12-02",
@@ -227,6 +219,14 @@
       {
         "date": "2026-12-09",
         "rate": 7.33
+      },
+      {
+        "date": "2026-12-10",
+        "rate": 7.33
+      },
+      {
+        "date": "2026-12-10",
+        "rate": 7.23
       }
     ]
   },
@@ -291,40 +291,70 @@
   },
   "news": [
     {
+      "published": "Thu, 10 Dec 2026 19:51:51",
+      "source": "CNBC",
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 22:57:36",
+      "source": "CNBC",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 12:52:50",
+      "source": "CNBC",
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 16:51:27",
+      "source": "CNBC",
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+    },
+    {
       "published": "Wed, 09 Dec 2026 22:59:12",
       "source": "CNBC",
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
     },
     {
-      "published": "Wed, 09 Dec 2026 21:38:45",
-      "source": "CNBC",
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+      "published": "Fri, 11 Dec 2026 00:16:00",
+      "source": "MarketWatch",
+      "title": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
+      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 09 Dec 2026 19:17:00",
-      "source": "CNBC",
-      "title": "Here is what changed in the new Fed statement",
-      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
+      "published": "Thu, 10 Dec 2026 23:32:00",
+      "source": "MarketWatch",
+      "title": "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 09 Dec 2026 17:41:15",
-      "source": "CNBC",
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+      "published": "Thu, 10 Dec 2026 22:45:00",
+      "source": "MarketWatch",
+      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 09 Dec 2026 03:15:59",
-      "source": "CNBC",
-      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+      "published": "Thu, 10 Dec 2026 22:41:00",
+      "source": "MarketWatch",
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+      "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 22:26:00",
+      "source": "MarketWatch",
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 09 2026",
-      "change": -0.01,
+      "asof_label": "Dec 10 2026",
+      "change": 0.0,
       "rate": 6.94
     },
     "ten_year_treasury": {
@@ -332,8 +362,8 @@
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 09 2026",
-      "change": -0.02,
+      "asof_label": "Dec 10 2026",
+      "change": 0.0,
       "rate": 6.52
     }
   },
@@ -364,11 +394,11 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.3
+      "yield": 4.29
     },
     {
       "tenor": "3M",
-      "yield": 4.38
+      "yield": 4.36
     },
     {
       "tenor": "6M",
@@ -392,7 +422,7 @@
     },
     {
       "tenor": "10Y",
-      "yield": 4.92
+      "yield": 4.93
     },
     {
       "tenor": "20Y",
@@ -400,7 +430,7 @@
     },
     {
       "tenor": "30Y",
-      "yield": 5.31
+      "yield": 5.3
     }
   ],
   "warnings": []
