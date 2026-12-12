@@ -90,31 +90,31 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4307
+      "rate": 1.4348
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6722
+      "rate": 6.6806
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.92123
+      "rate": 0.92421
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.76848
+      "rate": 0.77177
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.78
+      "rate": 92.42
     },
     "JPY": {
       "change_pct": 0,
@@ -126,16 +126,16 @@
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1322.24
+      "rate": 1325.5
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.8204
+      "rate": 19.9094
     }
   },
-  "generated_at": "2026-12-11T06:29:53+00:00",
+  "generated_at": "2026-12-12T06:27:07+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -181,10 +181,6 @@
   "history": {
     "thirty_year_fixed_daily": [
       {
-        "date": "2026-11-18",
-        "rate": 7.35
-      },
-      {
         "date": "2026-11-25",
         "rate": 7.38
       },
@@ -195,10 +191,6 @@
       {
         "date": "2026-12-02",
         "rate": 7.28
-      },
-      {
-        "date": "2026-12-03",
-        "rate": 7.44
       },
       {
         "date": "2026-12-03",
@@ -221,12 +213,20 @@
         "rate": 7.33
       },
       {
+        "date": "2026-12-09",
+        "rate": 7.35
+      },
+      {
         "date": "2026-12-10",
         "rate": 7.33
       },
       {
         "date": "2026-12-10",
         "rate": 7.23
+      },
+      {
+        "date": "2026-12-11",
+        "rate": 7.25
       }
     ]
   },
@@ -291,6 +291,12 @@
   },
   "news": [
     {
+      "published": "Fri, 11 Dec 2026 20:37:45",
+      "source": "CNBC",
+      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+    },
+    {
       "published": "Thu, 10 Dec 2026 19:51:51",
       "source": "CNBC",
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -315,55 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
     },
     {
-      "published": "Wed, 09 Dec 2026 22:59:12",
-      "source": "CNBC",
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+      "published": "Sat, 12 Dec 2026 02:30:00",
+      "source": "MarketWatch",
+      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
     },
     {
-      "published": "Fri, 11 Dec 2026 00:16:00",
+      "published": "Sat, 12 Dec 2026 02:01:00",
       "source": "MarketWatch",
-      "title": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
-      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
+      "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 10 Dec 2026 23:32:00",
+      "published": "Sat, 12 Dec 2026 01:31:00",
       "source": "MarketWatch",
-      "title": "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 10 Dec 2026 22:45:00",
+      "published": "Sat, 12 Dec 2026 01:02:00",
       "source": "MarketWatch",
-      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+      "title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
+      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 10 Dec 2026 22:41:00",
+      "published": "Fri, 11 Dec 2026 22:33:00",
       "source": "MarketWatch",
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
-      "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Thu, 10 Dec 2026 22:26:00",
-      "source": "MarketWatch",
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories"
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 10 2026",
-      "change": 0.0,
-      "rate": 6.94
+      "asof_label": "Dec 11 2026",
+      "change": -0.07,
+      "rate": 6.87
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 10 2026",
-      "change": 0.0,
+      "asof_label": "Dec 11 2026",
+      "change": -0.08,
       "rate": 6.52
     }
   },
@@ -398,39 +398,39 @@
     },
     {
       "tenor": "3M",
-      "yield": 4.36
+      "yield": 4.37
     },
     {
       "tenor": "6M",
-      "yield": 4.54
+      "yield": 4.55
     },
     {
       "tenor": "1Y",
-      "yield": 4.7
+      "yield": 4.69
     },
     {
       "tenor": "2Y",
-      "yield": 4.78
+      "yield": 4.74
     },
     {
       "tenor": "5Y",
-      "yield": 4.78
+      "yield": 4.73
     },
     {
       "tenor": "7Y",
-      "yield": 4.84
+      "yield": 4.8
     },
     {
       "tenor": "10Y",
-      "yield": 4.93
+      "yield": 4.88
     },
     {
       "tenor": "20Y",
-      "yield": 5.35
+      "yield": 5.3
     },
     {
       "tenor": "30Y",
-      "yield": 5.3
+      "yield": 5.26
     }
   ],
   "warnings": []
