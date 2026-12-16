@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.442
+      "rate": 1.4432
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.692
+      "rate": 6.6986
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.92989
+      "rate": 0.93171
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.77681
+      "rate": 0.7797
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.19
+      "rate": 92.0
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 161.87
+      "rate": 162.04
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1325.38
+      "rate": 1341.55
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.9321
+      "rate": 19.782
     }
   },
-  "generated_at": "2026-12-15T10:42:13+00:00",
+  "generated_at": "2026-12-16T06:25:43+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -197,10 +197,6 @@
         "rate": 7.21
       },
       {
-        "date": "2026-12-07",
-        "rate": 7.35
-      },
-      {
         "date": "2026-12-08",
         "rate": 7.35
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-14",
         "rate": 7.25
+      },
+      {
+        "date": "2026-12-15",
+        "rate": 7.24
       }
     ]
   },
@@ -291,6 +291,24 @@
   },
   "news": [
     {
+      "published": "Wed, 16 Dec 2026 01:30:39",
+      "source": "CNBC",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+    },
+    {
+      "published": "Tue, 15 Dec 2026 17:00:32",
+      "source": "CNBC",
+      "title": "The economy isn't doing Main Street many favors",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
+    },
+    {
+      "published": "Tue, 15 Dec 2026 15:45:12",
+      "source": "CNBC",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+    },
+    {
       "published": "Tue, 15 Dec 2026 03:30:00",
       "source": "CNBC",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -303,67 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
     },
     {
-      "published": "Mon, 14 Dec 2026 14:21:00",
-      "source": "CNBC",
-      "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
-    },
-    {
-      "published": "Mon, 14 Dec 2026 13:08:20",
-      "source": "CNBC",
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
-    },
-    {
-      "published": "Fri, 11 Dec 2026 20:37:45",
-      "source": "CNBC",
-      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 10:30:00",
+      "published": "Wed, 16 Dec 2026 02:30:00",
       "source": "MarketWatch",
-      "title": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
-      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 15 Dec 2026 10:16:00",
-      "source": "MarketWatch",
-      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
-      "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 10:15:00",
+      "published": "Wed, 16 Dec 2026 02:15:00",
       "source": "MarketWatch",
       "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 15 Dec 2026 09:34:00",
+      "published": "Wed, 16 Dec 2026 02:00:00",
       "source": "MarketWatch",
-      "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
-      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+      "title": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
+      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 15 Dec 2026 08:51:00",
+      "published": "Wed, 16 Dec 2026 01:35:00",
       "source": "MarketWatch",
-      "title": "A winning European hedge fund shares its top five stock picks \u2014 and the high-flying pharma it\u2019s betting against",
-      "url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories"
+      "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Wed, 16 Dec 2026 00:15:00",
+      "source": "MarketWatch",
+      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 14 2026",
-      "change": 0.0,
-      "rate": 6.87
+      "asof_label": "Dec 15 2026",
+      "change": -0.01,
+      "rate": 6.86
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 14 2026",
-      "change": 0.0,
+      "asof_label": "Dec 15 2026",
+      "change": -0.01,
       "rate": 6.52
     }
   },
@@ -394,7 +394,7 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.29
+      "yield": 4.3
     },
     {
       "tenor": "3M",
@@ -406,27 +406,27 @@
     },
     {
       "tenor": "1Y",
-      "yield": 4.69
+      "yield": 4.67
     },
     {
       "tenor": "2Y",
-      "yield": 4.72
+      "yield": 4.67
     },
     {
       "tenor": "5Y",
-      "yield": 4.7
+      "yield": 4.66
     },
     {
       "tenor": "7Y",
-      "yield": 4.76
+      "yield": 4.73
     },
     {
       "tenor": "10Y",
-      "yield": 4.86
+      "yield": 4.84
     },
     {
       "tenor": "20Y",
-      "yield": 5.28
+      "yield": 5.27
     },
     {
       "tenor": "30Y",
