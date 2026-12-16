@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4432
+      "rate": 1.4444
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6986
+      "rate": 6.7118
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.93171
+      "rate": 0.93423
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.7797
+      "rate": 0.78368
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.0
+      "rate": 92.1
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 162.04
+      "rate": 162.01
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1341.55
+      "rate": 1351.5
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.782
+      "rate": 19.8645
     }
   },
-  "generated_at": "2026-12-16T06:25:43+00:00",
+  "generated_at": "2026-12-16T21:37:32+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -197,10 +197,6 @@
         "rate": 7.21
       },
       {
-        "date": "2026-12-08",
-        "rate": 7.35
-      },
-      {
         "date": "2026-12-09",
         "rate": 7.33
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-15",
         "rate": 7.24
+      },
+      {
+        "date": "2026-12-16",
+        "rate": 7.25
       }
     ]
   },
@@ -321,49 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
     },
     {
-      "published": "Wed, 16 Dec 2026 02:30:00",
+      "published": "Wed, 16 Dec 2026 21:15:00",
       "source": "MarketWatch",
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 16 Dec 2026 02:15:00",
+      "published": "Wed, 16 Dec 2026 21:13:00",
       "source": "MarketWatch",
-      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
+      "title": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 16 Dec 2026 02:00:00",
-      "source": "MarketWatch",
-      "title": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
-      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Wed, 16 Dec 2026 01:35:00",
-      "source": "MarketWatch",
-      "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Wed, 16 Dec 2026 00:15:00",
+      "published": "Wed, 16 Dec 2026 21:00:00",
       "source": "MarketWatch",
       "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Wed, 16 Dec 2026 20:46:00",
+      "source": "MarketWatch",
+      "title": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Wed, 16 Dec 2026 20:23:00",
+      "source": "MarketWatch",
+      "title": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 15 2026",
+      "asof_label": "Dec 16 2026",
       "change": -0.01,
-      "rate": 6.86
+      "rate": 6.85
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 15 2026",
-      "change": -0.01,
+      "asof_label": "Dec 16 2026",
+      "change": 0.01,
       "rate": 6.52
     }
   },
@@ -406,31 +406,31 @@
     },
     {
       "tenor": "1Y",
-      "yield": 4.67
+      "yield": 4.69
     },
     {
       "tenor": "2Y",
-      "yield": 4.67
+      "yield": 4.71
     },
     {
       "tenor": "5Y",
-      "yield": 4.66
-    },
-    {
-      "tenor": "7Y",
       "yield": 4.73
     },
     {
+      "tenor": "7Y",
+      "yield": 4.8
+    },
+    {
       "tenor": "10Y",
-      "yield": 4.84
+      "yield": 4.9
     },
     {
       "tenor": "20Y",
-      "yield": 5.27
+      "yield": 5.33
     },
     {
       "tenor": "30Y",
-      "yield": 5.24
+      "yield": 5.3
     }
   ],
   "warnings": []
