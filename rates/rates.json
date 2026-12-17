@@ -135,7 +135,7 @@
       "rate": 19.8562
     }
   },
-  "generated_at": "2026-12-17T18:17:19+00:00",
+  "generated_at": "2026-12-17T22:17:41+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -194,10 +194,6 @@
       },
       {
         "date": "2026-12-09",
-        "rate": 7.33
-      },
-      {
-        "date": "2026-12-09",
         "rate": 7.35
       },
       {
@@ -223,6 +219,10 @@
       {
         "date": "2026-12-16",
         "rate": 7.25
+      },
+      {
+        "date": "2026-12-17",
+        "rate": 7.33
       },
       {
         "date": "2026-12-17",
@@ -321,49 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
     },
     {
-      "published": "Thu, 17 Dec 2026 18:15:00",
+      "published": "Thu, 17 Dec 2026 21:47:00",
       "source": "MarketWatch",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
+      "title": "Census data flashes a warning for Social Security and healthcare",
+      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 17 Dec 2026 18:01:00",
+      "published": "Thu, 17 Dec 2026 21:44:00",
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+      "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 17 Dec 2026 18:01:00",
+      "published": "Thu, 17 Dec 2026 21:28:00",
       "source": "MarketWatch",
       "title": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
       "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 17 Dec 2026 17:47:00",
+      "published": "Thu, 17 Dec 2026 21:15:00",
       "source": "MarketWatch",
-      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
-      "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 17 Dec 2026 17:45:00",
+      "published": "Thu, 17 Dec 2026 21:00:00",
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 16 2026",
-      "change": -0.01,
-      "rate": 6.85
+      "asof_label": "Dec 17 2026",
+      "change": 0.03,
+      "rate": 6.88
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 16 2026",
-      "change": 0.01,
+      "asof_label": "Dec 17 2026",
+      "change": 0.08,
       "rate": 6.52
     }
   },
@@ -394,43 +394,43 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.3
+      "yield": 4.31
     },
     {
       "tenor": "3M",
-      "yield": 4.39
+      "yield": 4.4
     },
     {
       "tenor": "6M",
-      "yield": 4.58
+      "yield": 4.6
     },
     {
       "tenor": "1Y",
-      "yield": 4.69
-    },
-    {
-      "tenor": "2Y",
-      "yield": 4.71
-    },
-    {
-      "tenor": "5Y",
       "yield": 4.73
     },
     {
+      "tenor": "2Y",
+      "yield": 4.81
+    },
+    {
+      "tenor": "5Y",
+      "yield": 4.82
+    },
+    {
       "tenor": "7Y",
-      "yield": 4.8
+      "yield": 4.89
     },
     {
       "tenor": "10Y",
-      "yield": 4.9
+      "yield": 4.99
     },
     {
       "tenor": "20Y",
-      "yield": 5.33
+      "yield": 5.41
     },
     {
       "tenor": "30Y",
-      "yield": 5.3
+      "yield": 5.38
     }
   ],
   "warnings": []
