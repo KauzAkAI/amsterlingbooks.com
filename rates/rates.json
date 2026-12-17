@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4444
+      "rate": 1.4438
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.7118
+      "rate": 6.7051
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.93423
+      "rate": 0.93362
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.78368
+      "rate": 0.78282
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.1
+      "rate": 92.3
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 162.01
+      "rate": 161.19
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1351.5
+      "rate": 1344.58
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.8645
+      "rate": 19.8562
     }
   },
-  "generated_at": "2026-12-17T01:55:39+00:00",
+  "generated_at": "2026-12-17T18:17:19+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -185,10 +185,6 @@
         "rate": 7.38
       },
       {
-        "date": "2026-11-25",
-        "rate": 7.21
-      },
-      {
         "date": "2026-12-02",
         "rate": 7.28
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-16",
         "rate": 7.25
+      },
+      {
+        "date": "2026-12-17",
+        "rate": 7.15
       }
     ]
   },
@@ -291,6 +291,24 @@
   },
   "news": [
     {
+      "published": "Thu, 17 Dec 2026 15:09:51",
+      "source": "CNBC",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "published": "Thu, 17 Dec 2026 08:56:23",
+      "source": "CNBC",
+      "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+    },
+    {
+      "published": "Thu, 17 Dec 2026 03:52:12",
+      "source": "CNBC",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+    },
+    {
       "published": "Thu, 17 Dec 2026 00:01:01",
       "source": "CNBC",
       "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
@@ -303,52 +321,34 @@
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
     },
     {
-      "published": "Tue, 15 Dec 2026 17:00:32",
-      "source": "CNBC",
-      "title": "The economy isn't doing Main Street many favors",
-      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 15:45:12",
-      "source": "CNBC",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 03:30:00",
-      "source": "CNBC",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-    },
-    {
-      "published": "Thu, 17 Dec 2026 01:30:00",
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Thu, 17 Dec 2026 01:16:00",
-      "source": "MarketWatch",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Thu, 17 Dec 2026 01:15:00",
+      "published": "Thu, 17 Dec 2026 18:15:00",
       "source": "MarketWatch",
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 16 Dec 2026 23:27:00",
+      "published": "Thu, 17 Dec 2026 18:01:00",
       "source": "MarketWatch",
-      "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 16 Dec 2026 22:48:00",
+      "published": "Thu, 17 Dec 2026 18:01:00",
       "source": "MarketWatch",
-      "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
+      "title": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 17 Dec 2026 17:47:00",
+      "source": "MarketWatch",
+      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
+      "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Thu, 17 Dec 2026 17:45:00",
+      "source": "MarketWatch",
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
     }
   ],
   "rates": {
