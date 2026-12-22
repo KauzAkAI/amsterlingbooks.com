@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4412
+      "rate": 1.4355
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.7042
+      "rate": 6.7065
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.93397
+      "rate": 0.93545
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.78213
+      "rate": 0.78212
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 92.38
+      "rate": 92.8
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 161.62
+      "rate": 161.68
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1333.26
+      "rate": 1338.88
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.9776
+      "rate": 20.032
     }
   },
-  "generated_at": "2026-12-22T02:52:27+00:00",
+  "generated_at": "2026-12-22T19:51:51+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -197,10 +197,6 @@
         "rate": 7.23
       },
       {
-        "date": "2026-12-14",
-        "rate": 7.25
-      },
-      {
         "date": "2026-12-15",
         "rate": 7.24
       },
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-21",
         "rate": 7.4
+      },
+      {
+        "date": "2026-12-22",
+        "rate": 7.41
       }
     ]
   },
@@ -291,6 +291,12 @@
   },
   "news": [
     {
+      "published": "Tue, 22 Dec 2026 02:48:32",
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+    },
+    {
       "published": "Fri, 18 Dec 2026 03:58:03",
       "source": "CNBC",
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -315,46 +321,40 @@
       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
     },
     {
-      "published": "Thu, 17 Dec 2026 00:01:01",
-      "source": "CNBC",
-      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+      "published": "Tue, 22 Dec 2026 19:32:00",
+      "source": "MarketWatch",
+      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 22 Dec 2026 01:35:00",
+      "published": "Tue, 22 Dec 2026 19:13:00",
       "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+      "title": "Social Security could run out of money sooner than expected. Here\u2019s how much your monthly check could get cut.",
+      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories"
     },
     {
-      "published": "Mon, 21 Dec 2026 23:45:00",
+      "published": "Tue, 22 Dec 2026 18:21:00",
       "source": "MarketWatch",
-      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
+      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories"
     },
     {
-      "published": "Mon, 21 Dec 2026 23:35:00",
+      "published": "Tue, 22 Dec 2026 18:10:00",
       "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
     },
     {
-      "published": "Mon, 21 Dec 2026 23:25:00",
+      "published": "Tue, 22 Dec 2026 18:05:00",
       "source": "MarketWatch",
-      "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Mon, 21 Dec 2026 22:47:00",
-      "source": "MarketWatch",
-      "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
-      "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories"
+      "title": "What \u2018Trump accounts\u2019 can teach children about investing",
+      "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 21 2026",
-      "change": 0.02,
+      "asof_label": "Dec 22 2026",
+      "change": 0.0,
       "rate": 6.92
     },
     "ten_year_treasury": {
@@ -362,8 +362,8 @@
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 21 2026",
-      "change": 0.03,
+      "asof_label": "Dec 22 2026",
+      "change": 0.01,
       "rate": 6.52
     }
   },
