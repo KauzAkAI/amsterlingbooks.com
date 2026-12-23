@@ -135,7 +135,7 @@
       "rate": 20.032
     }
   },
-  "generated_at": "2026-12-22T19:51:51+00:00",
+  "generated_at": "2026-12-23T00:08:54+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -321,34 +321,34 @@
       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
     },
     {
-      "published": "Tue, 22 Dec 2026 19:32:00",
+      "published": "Wed, 23 Dec 2026 00:01:00",
       "source": "MarketWatch",
-      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 22 Dec 2026 19:13:00",
-      "source": "MarketWatch",
-      "title": "Social Security could run out of money sooner than expected. Here\u2019s how much your monthly check could get cut.",
-      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 22 Dec 2026 18:21:00",
-      "source": "MarketWatch",
-      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-      "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Tue, 22 Dec 2026 18:10:00",
+      "published": "Tue, 22 Dec 2026 22:45:00",
       "source": "MarketWatch",
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
       "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
     },
     {
-      "published": "Tue, 22 Dec 2026 18:05:00",
+      "published": "Tue, 22 Dec 2026 21:45:00",
       "source": "MarketWatch",
-      "title": "What \u2018Trump accounts\u2019 can teach children about investing",
-      "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories"
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Tue, 22 Dec 2026 21:30:00",
+      "source": "MarketWatch",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+    },
+    {
+      "published": "Tue, 22 Dec 2026 21:18:00",
+      "source": "MarketWatch",
+      "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
     }
   ],
   "rates": {
@@ -394,7 +394,7 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.31
+      "yield": 4.34
     },
     {
       "tenor": "3M",
@@ -406,11 +406,11 @@
     },
     {
       "tenor": "1Y",
-      "yield": 4.76
+      "yield": 4.74
     },
     {
       "tenor": "2Y",
-      "yield": 4.86
+      "yield": 4.85
     },
     {
       "tenor": "5Y",
@@ -418,7 +418,7 @@
     },
     {
       "tenor": "7Y",
-      "yield": 4.93
+      "yield": 4.92
     },
     {
       "tenor": "10Y",
