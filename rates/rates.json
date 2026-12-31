@@ -90,52 +90,52 @@
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\udde6",
       "name": "Canadian Dollar",
-      "rate": 1.4441
+      "rate": 1.4434
     },
     "CNY": {
       "change_pct": 0,
       "flag": "\ud83c\udde8\ud83c\uddf3",
       "name": "Chinese Yuan",
-      "rate": 6.6621
+      "rate": 6.6665
     },
     "EUR": {
       "change_pct": 0,
       "flag": "\ud83c\uddea\ud83c\uddfa",
       "name": "Euro",
-      "rate": 0.94366
+      "rate": 0.94473
     },
     "GBP": {
       "change_pct": 0,
       "flag": "\ud83c\uddec\ud83c\udde7",
       "name": "British Pound",
-      "rate": 0.78747
+      "rate": 0.78696
     },
     "INR": {
       "change_pct": 0,
       "flag": "\ud83c\uddee\ud83c\uddf3",
       "name": "Indian Rupee",
-      "rate": 93.68
+      "rate": 93.53
     },
     "JPY": {
       "change_pct": 0,
       "flag": "\ud83c\uddef\ud83c\uddf5",
       "name": "Japanese Yen",
-      "rate": 162.53
+      "rate": 162.6
     },
     "KRW": {
       "change_pct": 0,
       "flag": "\ud83c\uddf0\ud83c\uddf7",
       "name": "Korean Won",
-      "rate": 1333.4
+      "rate": 1328.35
     },
     "MXN": {
       "change_pct": 0,
       "flag": "\ud83c\uddf2\ud83c\uddfd",
       "name": "Mexican Peso",
-      "rate": 19.9283
+      "rate": 20.03
     }
   },
-  "generated_at": "2026-12-31T01:03:12+00:00",
+  "generated_at": "2026-12-31T20:28:24+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -189,20 +189,12 @@
         "rate": 7.35
       },
       {
-        "date": "2026-12-10",
-        "rate": 7.23
-      },
-      {
         "date": "2026-12-16",
         "rate": 7.32
       },
       {
         "date": "2026-12-17",
         "rate": 7.15
-      },
-      {
-        "date": "2026-12-22",
-        "rate": 7.41
       },
       {
         "date": "2026-12-23",
@@ -227,6 +219,14 @@
       {
         "date": "2026-12-30",
         "rate": 7.44
+      },
+      {
+        "date": "2026-12-31",
+        "rate": 7.51
+      },
+      {
+        "date": "2026-12-31",
+        "rate": 7.25
       }
     ]
   },
@@ -291,6 +291,12 @@
   },
   "news": [
     {
+      "published": "Thu, 31 Dec 2026 02:42:53",
+      "source": "CNBC",
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
       "published": "Mon, 28 Dec 2026 03:51:54",
       "source": "CNBC",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -315,55 +321,49 @@
       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
     },
     {
-      "published": "Fri, 18 Dec 2026 03:58:03",
-      "source": "CNBC",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      "published": "Thu, 31 Dec 2026 20:00:00",
+      "source": "MarketWatch",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
     },
     {
-      "published": "Thu, 31 Dec 2026 00:22:00",
+      "published": "Thu, 31 Dec 2026 19:21:00",
       "source": "MarketWatch",
-      "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
-      "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 30 Dec 2026 22:42:00",
+      "published": "Thu, 31 Dec 2026 18:43:00",
       "source": "MarketWatch",
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 30 Dec 2026 20:21:00",
+      "published": "Thu, 31 Dec 2026 18:16:00",
       "source": "MarketWatch",
-      "title": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
-      "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+      "title": "How the stock market has been transformed heading into 2027",
+      "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
     },
     {
-      "published": "Wed, 30 Dec 2026 20:15:00",
+      "published": "Thu, 31 Dec 2026 18:15:00",
       "source": "MarketWatch",
-      "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-      "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Wed, 30 Dec 2026 20:11:00",
-      "source": "MarketWatch",
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
     }
   ],
   "rates": {
     "fifteen_year_fixed": {
-      "asof_label": "Dec 30 2026",
-      "change": 0.0,
-      "rate": 6.95
+      "asof_label": "Dec 31 2026",
+      "change": 0.06,
+      "rate": 7.01
     },
     "ten_year_treasury": {
       "change": 0.075,
       "rate": 4.56
     },
     "thirty_year_fixed": {
-      "asof_label": "Dec 30 2026",
-      "change": 0.0,
+      "asof_label": "Dec 31 2026",
+      "change": 0.07,
       "rate": 6.52
     }
   },
@@ -394,7 +394,7 @@
   "treasury_curve": [
     {
       "tenor": "1M",
-      "yield": 4.33
+      "yield": 4.37
     },
     {
       "tenor": "3M",
@@ -402,35 +402,35 @@
     },
     {
       "tenor": "6M",
-      "yield": 4.62
+      "yield": 4.66
     },
     {
       "tenor": "1Y",
-      "yield": 4.74
+      "yield": 4.82
     },
     {
       "tenor": "2Y",
-      "yield": 4.83
+      "yield": 4.98
     },
     {
       "tenor": "5Y",
-      "yield": 4.87
+      "yield": 5.04
     },
     {
       "tenor": "7Y",
-      "yield": 4.95
+      "yield": 5.12
     },
     {
       "tenor": "10Y",
-      "yield": 5.06
+      "yield": 5.21
     },
     {
       "tenor": "20Y",
-      "yield": 5.5
+      "yield": 5.62
     },
     {
       "tenor": "30Y",
-      "yield": 5.47
+      "yield": 5.59
     }
   ],
   "warnings": []
