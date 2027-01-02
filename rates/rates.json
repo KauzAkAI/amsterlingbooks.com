@@ -135,7 +135,7 @@
       "rate": 20.03
     }
   },
-  "generated_at": "2027-01-01T20:45:47+00:00",
+  "generated_at": "2027-01-02T01:44:00+00:00",
   "global_bonds_10y": {
     "Canada": {
       "change": 0.04,
@@ -321,6 +321,12 @@
       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
     },
     {
+      "published": "Sat, 02 Jan 2027 01:16:00",
+      "source": "MarketWatch",
+      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+    },
+    {
       "published": "Fri, 01 Jan 2027 20:30:00",
       "source": "MarketWatch",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -343,12 +349,6 @@
       "source": "MarketWatch",
       "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-    },
-    {
-      "published": "Fri, 01 Jan 2027 17:22:00",
-      "source": "MarketWatch",
-      "title": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
     }
   ],
   "rates": {
